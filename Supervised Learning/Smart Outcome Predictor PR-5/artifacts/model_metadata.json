@@ -1,0 +1,101 @@
+{
+    "feature_columns": [
+        "age",
+        "country_region",
+        "device_type",
+        "education_background",
+        "course_level",
+        "course_category",
+        "week_of_year",
+        "sessions",
+        "time_spent_hours",
+        "videos_watched",
+        "quiz_attempts",
+        "assignments_submitted",
+        "forum_posts",
+        "avg_quiz_score",
+        "attendance_rate",
+        "course_start_year",
+        "course_start_month",
+        "course_start_day"
+    ],
+    "classification_model_name": "XGBoost",
+    "regression_model_name": "XGBoost",
+    "categorical_options": {
+        "country_region": [
+            "Africa",
+            "Americas",
+            "Asia",
+            "Europe",
+            "Oceania"
+        ],
+        "device_type": [
+            "Laptop",
+            "Mobile",
+            "Tablet"
+        ],
+        "education_background": [
+            "Graduate",
+            "HighSchool",
+            "Undergrad",
+            "WorkingPro"
+        ],
+        "course_level": [
+            "Advanced",
+            "Beginner",
+            "Intermediate"
+        ],
+        "course_category": [
+            "Business",
+            "Data",
+            "Design",
+            "Marketing",
+            "Programming"
+        ]
+    },
+    "numeric_defaults": {
+        "age": 24.0,
+        "week_of_year": 27.0,
+        "sessions": 17.0,
+        "time_spent_hours": 16.1,
+        "videos_watched": 23.0,
+        "quiz_attempts": 7.0,
+        "assignments_submitted": 4.0,
+        "forum_posts": 1.0,
+        "avg_quiz_score": 66.9,
+        "attendance_rate": 0.855,
+        "course_start_year": 2024.0,
+        "course_start_month": 7.0,
+        "course_start_day": 16.0
+    },
+    "numeric_min": {
+        "age": 16.0,
+        "week_of_year": 1.0,
+        "sessions": 1.0,
+        "time_spent_hours": 0.6,
+        "videos_watched": 0.0,
+        "quiz_attempts": 0.0,
+        "assignments_submitted": 0.0,
+        "forum_posts": 0.0,
+        "avg_quiz_score": 0.0,
+        "attendance_rate": 0.313,
+        "course_start_year": 2024.0,
+        "course_start_month": 1.0,
+        "course_start_day": 1.0
+    },
+    "numeric_max": {
+        "age": 45.0,
+        "week_of_year": 52.0,
+        "sessions": 94.0,
+        "time_spent_hours": 76.8,
+        "videos_watched": 158.0,
+        "quiz_attempts": 20.0,
+        "assignments_submitted": 12.0,
+        "forum_posts": 8.0,
+        "avg_quiz_score": 100.0,
+        "attendance_rate": 1.0,
+        "course_start_year": 2024.0,
+        "course_start_month": 12.0,
+        "course_start_day": 31.0
+    }
+}
