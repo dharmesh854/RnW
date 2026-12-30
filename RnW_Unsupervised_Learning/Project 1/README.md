@@ -30,5 +30,3 @@ This project explores mall customer groups using three unsupervised learning alg
 ## Tools Used
 Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn and SciPy.
 
-## Video
-Add your 5–10 minute face + screen explanation video link here.
